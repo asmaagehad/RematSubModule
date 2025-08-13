@@ -1,0 +1,6 @@
+# pack-refs with: peeled
+2a26c5cc1b8a0615c4bd01f70b89b377576ba966 refs/heads/locks
+04e80705258233d605332ec61d8525ddc8f5ce88 refs/heads/master
+ad31af102b0f038e9c8e25cef1ed4a1fa5c78c7c refs/heads/servers
+45c9ccc4fa43643ccd94d54bbca0a918d4cccd0b refs/heads/service-tasks
+60d524b3cd7d6c8fdd194d99db773450b563bab3 refs/heads/wbadmin-uf-user
